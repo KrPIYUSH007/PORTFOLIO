@@ -4,13 +4,13 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Piyush Kumar | Portfolio</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <canvas id="bg-canvas"></canvas>
-
+<!--My Entire Navigation bar-->
   <nav id="navbar">
     <div class="nav-logo">&lt;PK/&gt;</div>
     <ul class="nav-links">
@@ -22,18 +22,18 @@
       <li><a href="#certifications">Certifications</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
-    <div class="hamburger" id="hamburger">&#9776;</div>
+    <div class="hamburger" id="hamburger">&#9776;</div> <!--to view in mobile devices three bars will appear instead -->
   </nav>
 
   <!-- HERO -->
-  <section id="hero">
+  <section id="hero"> <!--section used to divide webpage into meaningful parts=-->
     <div class="hero-content">
       <p class="hero-greeting">Hey there, I'm</p>
       <h1 class="hero-name">Piyush Kumar</h1>
       <div class="hero-typewriter">
         <span id="typewriter"></span><span class="cursor">|</span>
       </div>
-      <p class="hero-sub">CS undergrad @ BMS College of Engineering · CGPA 9.383</p>
+      <p class="hero-sub">CS undergrad @ BMS College of Engineering · CGPA 9.385</p>
       <div class="hero-btns">
         <a href="#projects" class="btn btn-primary">View Projects</a>
         <a href="#contact" class="btn btn-outline">Get in Touch</a>
@@ -50,11 +50,11 @@
           <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
           <span class="code-filename">piyush.js</span>
         </div>
-        <pre class="code-body"><code><span class="kw">const</span> <span class="var">piyush</span> = {
+        <pre class="code-body"><code><span class="kw">const</span> <span class="var">piyush</span> = { <!--pre preserves text format-->
   <span class="key">role</span>: <span class="str">"Full-Stack Dev"</span>,
   <span class="key">stack</span>: [<span class="str">"React"</span>, <span class="str">"Node.js"</span>,
           <span class="str">"Supabase"</span>, <span class="str">"Python"</span>],
-  <span class="key">cgpa</span>: <span class="num">9.383</span>,
+  <span class="key">cgpa</span>: <span class="num">9.385</span>,
   <span class="key">status</span>: <span class="str">"Building cool stuff"</span>,
   <span class="key">coffee</span>: <span class="num">Infinity</span>
 };</code></pre>
@@ -71,7 +71,7 @@
           <p>I'm a Computer Science undergrad at BMS College of Engineering, Bengaluru, with a passion for building full-stack web applications and exploring AI/ML systems.</p>
           <p>I love turning ideas into real products- from crafting clean UIs to designing scalable backends. When I'm not coding, I'm probably reading about distributed systems or brewing coffee.</p>
           <div class="about-stats">
-            <div class="stat"><span class="stat-num">9.383</span><span class="stat-label">CGPA</span></div>
+            <div class="stat"><span class="stat-num">9.385</span><span class="stat-label">CGPA</span></div>
             <div class="stat"><span class="stat-num">4+</span><span class="stat-label">Projects</span></div>
             <div class="stat"><span class="stat-num">10+</span><span class="stat-label">Technologies</span></div>
           </div>
@@ -174,11 +174,21 @@
             <span class="tag small">FastAPI</span>
           </div>
         </div>
+        <div class="project-card">
+          <div class="project-header">
+            <span class="project-icon">🌌</span>
+            <a href="https://github.com/KrPIYUSH007/ProcVerse" target="_blank" class="icon-link">GitHub ↗</a>
+          </div>
+          <h3>ProcVerse</h3>
+          <p>Real-time 3D galaxy that visualizes live Linux processes by parsing <code>/proc</code>. Child processes orbit parents as orbital mechanics, with a live diff engine detecting process spawn and death.</p>
+          <div class="project-tags">
+            <span class="tag small">Java</span>
+            <span class="tag small">JavaFX</span>
+            <span class="tag small">Linux</span>
+            <span class="tag small">/proc filesystem</span>
+          </div>
+        </div>
       </div>
-    </div>
-  </section>
-
-  <!-- EXPERIENCE -->
   <section id="experience">
     <div class="section-container">
       <h2 class="section-title">Experience</h2>
@@ -240,6 +250,16 @@
             <li>
               Ethics in Engineering Practice
               <a href="https://drive.google.com/file/d/1oQWxeE8C5odAX6uwFOIOFk942FopxwIV/view?usp=drive_link" target="_blank" class="cert-link">View ↗</a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="cert-card">
+          <div class="cert-issuer">Coursera</div>
+          <ul class="cert-list">
+            <li>
+              Supervised Machine Learning: Regression and Classification
+              <span class="cert-wip">Work in Progress</span>
             </li>
           </ul>
         </div>
