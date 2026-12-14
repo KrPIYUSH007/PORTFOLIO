@@ -170,7 +170,13 @@ document.getElementById('contact-form').addEventListener('submit', function(e) {
   → <span class="term-link" onclick="window.open('https://www.officialunisync.ac.in','_blank')">www.officialunisync.ac.in</span>
 
 <span class="term-highlight">Calority</span>  — Calorie & nutrition tracker
-  → <span class="term-link" onclick="window.open('https://calority.vercel.app','_blank')">calority.vercel.app</span>`,
+  → <span class="term-link" onclick="window.open('https://calority.vercel.app','_blank')">calority.vercel.app</span>
+
+<span class="term-highlight">Drive Copy Check</span> — Windows utility for verifying Google Drive backups
+  → <span class="term-link" onclick="window.open('https://github.com/KrPIYUSH007/drive-copy-check','_blank','noopener')">GitHub</span> · <span class="term-link" onclick="window.open('https://github.com/KrPIYUSH007/drive-copy-check/releases/latest','_blank','noopener')">Windows download</span>
+
+<span class="term-highlight">Potato Leaf Lab</span> — Seven-category potato leaf image classification
+  → <span class="term-link" onclick="window.open('https://github.com/KrPIYUSH007/potato-leaf-lab','_blank','noopener')">GitHub</span>`,
 
     experience: () =>
       `<span class="term-accent">Sept 2024–Dec 2024</span>  Assistant Editor Intern @ StayWhizzy`,

@@ -433,6 +433,7 @@ section { position: relative; z-index: 1; }
 }
 
 .project-icon { font-size: 1.8rem; }
+.project-links { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 0.35rem 0.8rem; }
 
 .icon-link {
   color: var(--muted);
