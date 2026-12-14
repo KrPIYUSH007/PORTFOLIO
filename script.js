@@ -154,16 +154,16 @@ document.getElementById('contact-form').addEventListener('submit', function(e) {
   <span class="term-accent">date</span>        — current date`,
 
     whoami: () =>
-      `<span class="term-highlight">Piyush Kumar</span> — Full-Stack Developer & CS undergrad\nBMS College of Engineering, Bengaluru · CGPA <span class="term-accent">9.383</span>`,
+      `<span class="term-highlight">Piyush Kumar</span> — Full-Stack Developer & CS undergrad\nBMS College of Engineering, Bengaluru · CGPA <span class="term-accent">9.3683</span>`,
 
     about: () =>
       `I build full-stack web apps and explore AI/ML systems.\nPassionate about clean UIs, scalable backends, and open source.\nCurrently: <span class="term-accent">Building cool stuff ☕</span>`,
 
     skills: () =>
       `<span class="term-highlight">Frontend  </span>  React · JavaScript · TypeScript · Tailwind CSS
-<span class="term-highlight">Backend   </span>  Node.js · Express · Python · FastAPI
-<span class="term-highlight">Database  </span>  Supabase · PostgreSQL · MongoDB · Firebase
-<span class="term-highlight">Tools     </span>  Git · Docker · Linux · C/C++ · DSA`,
+<span class="term-highlight">Backend   </span>  Node.js · Express · Hono · Deno · Python
+<span class="term-highlight">Database  </span>  Supabase · PostgreSQL · MySQL · MongoDB
+<span class="term-highlight">Tools     </span>  Git · Linux · Java · JavaFX · C · Jest`,
 
     projects: () =>
       `<span class="term-highlight">UniSync</span>   — College sync platform

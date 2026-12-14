@@ -689,7 +689,7 @@ footer {
   .about-grid, .contact-grid { grid-template-columns: 1fr; }
 }
 
-@media (max-width: 640px) {
+@media (max-width: 760px) {
   .nav-links { display: none; flex-direction: column; position: absolute; top: 100%; left: 0; right: 0; background: var(--bg); padding: 1rem 2rem; border-bottom: 1px solid var(--border); }
   .nav-links.open { display: flex; }
   .hamburger { display: block; }
